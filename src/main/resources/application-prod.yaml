@@ -1,0 +1,16 @@
+# Database
+spring:
+  datasource:
+    url: jdbc:postgresql://${db_host}/${db_name}
+    username: ${db_user}
+    password: ${db_password}
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
